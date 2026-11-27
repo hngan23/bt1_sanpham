@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.hh-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    gap: 32px 16px;
+    justify-content: center;
+    padding: 35px 15px 15px 15px;
+}
+
+.hh-box {
+    border-radius: 5px;
+    box-shadow: 0 0 5px silver;
+    position: relative;
+    margin: 0;
+    padding: 15px 0px 28px 0px;
+    text-align: center;
+    width: 200px;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+.hh-box:hover {
+    box-shadow: 0 0 5px red;
+}
+
+.hh-box-image {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+}
+
+.hh-box-icon {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    background-color: #888;
+    color: #fff;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+.hh-box-name {
+    position: absolute;
+    left: 0px;
+    top: -22px;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.hh-box-price {
+    position: absolute;
+    left: 8px;
+    bottom: 8px;
+    font-weight: bold;
+    color: #888;
+    font-size: 14px;
+}
+
+.hh-box-actions {
+    position: absolute;
+    right: 8px;
+    bottom: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    width: 22px;
+}
+
+.hh-box-actions a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    line-height: 18px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.hh-box-actions a:hover {
+    color: #000;
+}
+
+.phantrang {
+    text-align: center;
+    margin: 10px auto 35px auto;
+}
+
+.phantrang button {
+    padding: 5px 12px;
+    margin: 0 3px;
+    border: 1px solid #999;
+    background-color: #e6e6e6;
+    color: #222;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.phantrang button:hover {
+    background-color: #d0d0d0;
+}
